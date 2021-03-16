@@ -7,6 +7,7 @@ type AffairsPropsType = { //// need to fix any
     data: Array<AffairType>
     setFilter: (value: FilterType) => void
     deleteAffairCallback: (_id: number) => void
+    filter: FilterType
 }
 
 function Affairs(props: AffairsPropsType) {
@@ -30,7 +31,10 @@ function Affairs(props: AffairsPropsType) {
     const setLow = (value: FilterType) => {
         props.setFilter(value)
     };
-
+    const btnStyleAll = affairStyle.styleFilter + ' ' + (props.filter === 'all' ? affairStyle.active : '')
+    const btnStyleHigh = affairStyle.styleFilter + ' ' + (props.filter === 'high' ? affairStyle.active : '')
+    const btnStyleMiddle = affairStyle.styleFilter + ' ' + (props.filter === 'middle' ? affairStyle.active : '')
+    const btnStyleLow = affairStyle.styleFilter + ' ' + (props.filter === 'low' ? affairStyle.active : '')
     return (
         <div className={affairStyle.affairSize}>
 
@@ -38,10 +42,10 @@ function Affairs(props: AffairsPropsType) {
                 {mappedAffairs}
             </div>
             <div>
-                <button onClick={() => setAll('all')}>All</button>
-                <button onClick={() => setHigh('high')}>High</button>
-                <button onClick={() => setMiddle('middle')}>Middle</button>
-                <button onClick={() => setLow('low')}>Low</button>
+                <button className={btnStyleAll} onClick={() => setAll('all')}>All</button>
+                <button className={btnStyleHigh} onClick={() => setHigh('high')}>High</button>
+                <button className={btnStyleMiddle} onClick={() => setMiddle('middle')}>Middle</button>
+                <button className={btnStyleLow} onClick={() => setLow('low')}>Low</button>
             </div>
 
         </div>

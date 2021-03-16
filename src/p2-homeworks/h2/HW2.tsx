@@ -7,7 +7,7 @@ export type AffairPriorityType = 'high' | 'low' | 'middle';
 export type AffairType = {
     _id: number
     name: string
-    priority: string
+    priority: AffairPriorityType
 }; // need to fix any
 export type FilterType = "all" | AffairPriorityType;
 
@@ -23,10 +23,10 @@ const defaultAffairs: Array<AffairType> = [ // need to fix any
 // pure helper functions
 export const filterAffairs = (affairs: Array<AffairType>, filter: FilterType): Array<AffairType> => {
     if (filter === "all") return affairs;
-    if (filter === "high") return affairs.filter(t => t.priority === filter);
-    if (filter === "low") return affairs.filter(t => t.priority === filter);
-    if (filter === "middle") return affairs.filter(t => t.priority === filter);
-    return affairs;
+        // if (filter === "high") return affairs.filter(t => t.priority === filter);
+        // if (filter === "low") return affairs.filter(t => t.priority === filter);
+    // if (filter === "middle") return affairs.filter(t => t.priority === filter);
+    else return affairs.filter(a => a.priority === filter);
 }
 export const deleteAffair = (affairs: Array<AffairType>, _id: number): Array<AffairType> => { // need to fix any
     return affairs.filter(t => t._id !== _id); // need to fix
@@ -49,6 +49,7 @@ function HW2() {
                 data={filteredAffairs}
                 setFilter={setFilter}
                 deleteAffairCallback={deleteAffairCallback}
+                filter={filter}
             />
 
             <hr/>

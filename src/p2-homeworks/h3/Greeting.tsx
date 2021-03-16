@@ -23,9 +23,12 @@ const Greeting: React.FC<GreetingPropsType> = (
     return (
         <div>
             <input value={name} onKeyPress={onKeyPress} onChange={setNameCallback} className={inputClass}/>
-            <span>  {error}  </span>
-            <button style={{color: '#d2b704', background: 'black'}} onClick={addUser}>add</button>
-            <span>  {totalUsers}  </span>
+
+            <button style={{color: '#85ff36', background: 'darkviolet', marginLeft: '10px'}} disabled={!name}
+                    onClick={addUser}> add
+            </button>
+            <span> Total count: {totalUsers}  </span>
+            <div><span style={{'color': 'red'}}>  {error}  </span></div>
         </div>
     );
 }

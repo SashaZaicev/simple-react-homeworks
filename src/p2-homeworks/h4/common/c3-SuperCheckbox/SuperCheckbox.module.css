@@ -1,4 +1,18 @@
+.checkbox:checked {
+    /*width: 20px;*/
+    /*height: 20px;*/
+    appearance: none;
+    background-size: 100%;
+    background-image: url("smiley_PNG107.png");
+}
+
 .checkbox {
+    margin-right: 30px;
+    width: 20px;
+    height: 20px;
+    appearance: none;
+    background-size: 100%;
+    background-image: url("smiley_PNG99.png");
 
 }
 

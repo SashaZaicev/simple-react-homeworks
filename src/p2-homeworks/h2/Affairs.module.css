@@ -1,8 +1,41 @@
 .hWStyleAll {
-display: grid;
+    display: grid;
 }
+
 .affairSize {
     display: grid;
     border: 5px blueviolet solid;
-    width: 300px;
+    width: 270px;
+}
+
+.styleFilter {
+    margin: 10px;
+    padding: 5px;
+    background-color: #48007a;
+    color: lime;
+    cursor: pointer;
+}
+
+.active {
+    color: yellow;
+    font-weight: bold;
+}
+.high {
+    color: #560101;
+}
+.middle {
+    color: #ff5000;
+}
+.low {
+    color: #dcf6b7;
+}
+.propertyCol {
+    display: grid;
+    grid-template-columns: 1fr 1fr 20px;
+    padding: 5px;
+}
+
+.propertyCol button {
+    background-color: #48007a;
+    color: lime;
 }

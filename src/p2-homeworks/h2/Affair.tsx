@@ -1,5 +1,6 @@
 import React from "react";
 import {AffairType} from "./HW2";
+import st from './Affairs.module.css'
 
 type AffairPropsType = {
     // key не нужно типизировать
@@ -11,10 +12,11 @@ function Affair(props: AffairPropsType) {
     const deleteCallback = () => {
         props.deleteAffairCallback(props.affair._id)
     };
+    const stPriority = st[props.affair.priority]
     return (
-        <div>
+        <div className={st.propertyCol}>
             <span>{props.affair.name} </span>
-            <span>{props.affair.priority} </span>
+            <span className={stPriority}>{props.affair.priority} </span>
             <button onClick={deleteCallback}>X</button>
         </div>
     );

@@ -4,6 +4,7 @@ import s from "./HW4.module.css";
 import SuperButton from "./common/c2-SuperButton/SuperButton";
 import SuperCheckbox from "./common/c3-SuperCheckbox/SuperCheckbox";
 import AlternativeSuperButton from "./common/c2-SuperButton/AlternativeSuperButton";
+import ch from './common/c3-SuperCheckbox/SuperCheckbox.module.css'
 
 function HW4() {
     const [text, setText] = useState<string>(" ");
@@ -15,7 +16,7 @@ function HW4() {
             alert(text); // если нет ошибки показать текст
         }
     }
-    const clearInput = () => {debugger
+    const clearInput = () => {
         setText('')
     }
 
@@ -54,6 +55,7 @@ function HW4() {
 
                 {/*// onChange тоже должен работать*/}
                 <SuperCheckbox checked={checked} onChange={testOnChange}>some text №2 </SuperCheckbox>
+                <SuperCheckbox checked={checked} onChange={testOnChange}>some text №3 </SuperCheckbox>
             </div>
 
             <hr/>
