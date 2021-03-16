@@ -18,8 +18,8 @@ const SuperButton: React.FC<SuperButtonPropsType> = (
 
     return (
         <button style={{
-            color: 'gold',
-            background: 'black',
+            color: '#3bff25',
+            background: '#9400d3',
             margin: '10px',
             border: 'none',
             padding: '5px',

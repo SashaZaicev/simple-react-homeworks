@@ -17,6 +17,7 @@ beforeEach(() => {
 test("sort name up", () => {
     const newState = homeWorkReducer(initialState, {type: "sort", payload: "up"});
 
+    // expect(newState.name[0]).toBe("Александр");
     console.log(newState);
     // expect(...).toBe(...);
 });

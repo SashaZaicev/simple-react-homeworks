@@ -1,0 +1,45 @@
+.colorWave {
+    height: 50px;
+    width: 338px;
+    position: relative;
+    background: linear-gradient(
+            135deg, #0fe6d2, #efd814, #f526dc);
+    border-radius: 10px;
+    cursor: default;
+    animation: animate 1.5s linear infinite;
+}
+
+.colorWave .clockSee {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.colorWave .clockSee {
+    height: 40px;
+    width: 328px;
+    background: #1b1b1b;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.clockSees {
+    width: 338px;
+    display: flex;
+    justify-content: center;
+}
+
+@keyframes animate {
+    100% {
+        filter: hue-rotate(360deg);
+    }
+}
+
+.btnControl {
+    width: 338px;
+    display: flex;
+    justify-content: center;
+}
