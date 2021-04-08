@@ -6,7 +6,6 @@ const arr = ["x", "y", "z"];
 
 function HW7() {
     const [value, onChangeOption] = useState(arr[0]);
-
     return (
         <div>
             <hr/>

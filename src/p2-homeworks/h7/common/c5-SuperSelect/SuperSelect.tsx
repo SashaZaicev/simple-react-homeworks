@@ -15,9 +15,11 @@ const SuperSelect: React.FC<SuperSelectPropsType> = (
     }
 ) => {
     // const mappedOptions: any[] = []; // map options with key
-    const mappedOptions: any [] = options.map(
+    const mappedOptions = options.map(
         (o, i) => ( // map options with key
-            <option key={i}>
+            <option key={i}
+                    value={o}
+            >
                 {o}
             </option>))
 

@@ -24,11 +24,11 @@ const GreetingContainer: React.FC<GreetingContainerPropsType> = ({users, addUser
     };
     const addUser = () => {
         if (name !== '') {
+            name.trim()
             addUserCallback(name)
             alert(name);
             setName("")
         } else return setError('InvalidName')
-        // need to fix
     };
 
     const totalUsers = users.length; // need to fix

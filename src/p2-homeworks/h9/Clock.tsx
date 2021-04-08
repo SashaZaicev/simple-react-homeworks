@@ -11,7 +11,7 @@ function Clock() {
         clearInterval(timerId)
     }
     const start = () => {
-        stop()
+        // stop()
         const id: number = window.setInterval(() => {
             setDate(new Date())
         }, 1000);
@@ -19,11 +19,9 @@ function Clock() {
     }
 
     const onMouseEnter = (event: React.MouseEvent<HTMLDivElement, MouseEvent>) => {
-        let target = event.target;
         setShow(true)
     };
     const onMouseLeave = (event: React.MouseEvent<HTMLDivElement, MouseEvent>) => {
-        let target = event.target;
         setShow(false)
     };
 

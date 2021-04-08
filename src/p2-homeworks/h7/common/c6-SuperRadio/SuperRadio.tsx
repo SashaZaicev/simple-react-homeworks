@@ -4,7 +4,7 @@ import s from './SuperRadio.module.css'
 type DefaultRadioPropsType = DetailedHTMLProps<InputHTMLAttributes<HTMLInputElement>, HTMLInputElement>
 
 type SuperRadioPropsType = DefaultRadioPropsType & {
-    options?: any[]
+    options?: string[]
     onChangeOption: (option: string) => void
 }
 
@@ -16,25 +16,21 @@ const SuperRadio: React.FC<SuperRadioPropsType> = (
         ...restProps
     }
 ) => {
+
     const onChangeCallback = (e: ChangeEvent<HTMLInputElement>) => {
-        // onChange, onChangeOption
         onChangeOption(e.currentTarget.value)
     }
 
 
-    const mappedOptions: any[] = options ? options.map((o, i) => ( // map options with key
+    const mappedOptions = options ? options.map((o, i) => ( // map options with key
         <span className={s.radio}>
             <label key={name + "-" + i}>
                 <input
-                    // style={{
-                    //     display: 'none'
-                    // }}
                     type="radio"
                     onChange={onChangeCallback}
                     name={'hw7'}
-                    value={o.value}
-                    checked={true}
-
+                    value={o}
+                    checked={o === value}
                     // name, checked, value, onChange
                 />
                 {o}

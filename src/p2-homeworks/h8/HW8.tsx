@@ -15,7 +15,7 @@ export const initialPeople = [
 function HW8() {
     const [people, setPeople] = useState(initialPeople);
 
-    const finalPeople = people.map(p => {debugger
+    const finalPeople = people.map(p => {
         return <div key={p._id}>
             {p.name}' '
             {p.age}

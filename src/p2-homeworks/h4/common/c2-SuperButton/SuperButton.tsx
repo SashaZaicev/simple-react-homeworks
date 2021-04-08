@@ -26,6 +26,7 @@ const SuperButton: React.FC<SuperButtonPropsType> = (
             borderRadius: '20%',
 
         }}
+
                 className={finalClassName}
                 {...restProps} // отдаём кнопке остальные пропсы если они есть (children там внутри)
         />

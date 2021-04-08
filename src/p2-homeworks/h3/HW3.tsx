@@ -19,6 +19,7 @@ function HW3() {
             _id: v1(),
             name: name,
         };
+
         setUsers([...users, newUser]); // need to fix
     }
     const clearAll = () => {
