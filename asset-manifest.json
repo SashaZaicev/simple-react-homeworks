@@ -1,24 +1,22 @@
 {
   "files": {
-    "main.css": "/simple-react-homeworks/static/css/main.ba874587.chunk.css",
-    "main.js": "/simple-react-homeworks/static/js/main.c7e0f3ec.chunk.js",
-    "main.js.map": "/simple-react-homeworks/static/js/main.c7e0f3ec.chunk.js.map",
-    "runtime-main.js": "/simple-react-homeworks/static/js/runtime-main.f59815ab.js",
-    "runtime-main.js.map": "/simple-react-homeworks/static/js/runtime-main.f59815ab.js.map",
-    "static/js/2.9b6351b6.chunk.js": "/simple-react-homeworks/static/js/2.9b6351b6.chunk.js",
-    "static/js/2.9b6351b6.chunk.js.map": "/simple-react-homeworks/static/js/2.9b6351b6.chunk.js.map",
+    "main.css": "/simple-react-homeworks/static/css/main.b92fa2d1.chunk.css",
+    "main.js": "/simple-react-homeworks/static/js/main.f241a968.chunk.js",
+    "main.js.map": "/simple-react-homeworks/static/js/main.f241a968.chunk.js.map",
+    "runtime-main.js": "/simple-react-homeworks/static/js/runtime-main.996d5db5.js",
+    "runtime-main.js.map": "/simple-react-homeworks/static/js/runtime-main.996d5db5.js.map",
+    "static/js/2.140f126c.chunk.js": "/simple-react-homeworks/static/js/2.140f126c.chunk.js",
+    "static/js/2.140f126c.chunk.js.map": "/simple-react-homeworks/static/js/2.140f126c.chunk.js.map",
     "index.html": "/simple-react-homeworks/index.html",
-    "precache-manifest.2025632a532b9a40408719914b7cb34d.js": "/simple-react-homeworks/precache-manifest.2025632a532b9a40408719914b7cb34d.js",
-    "service-worker.js": "/simple-react-homeworks/service-worker.js",
-    "static/css/main.ba874587.chunk.css.map": "/simple-react-homeworks/static/css/main.ba874587.chunk.css.map",
-    "static/js/2.9b6351b6.chunk.js.LICENSE.txt": "/simple-react-homeworks/static/js/2.9b6351b6.chunk.js.LICENSE.txt",
-    "static/media/cat_standing_animated.gif": "/simple-react-homeworks/static/media/cat_standing_animated.01b625ce.gif",
-    "static/media/SuperCheckbox.module.css": "/simple-react-homeworks/static/media/smiley_PNG99.00aa181b.png"
+    "static/css/main.b92fa2d1.chunk.css.map": "/simple-react-homeworks/static/css/main.b92fa2d1.chunk.css.map",
+    "static/js/2.140f126c.chunk.js.LICENSE.txt": "/simple-react-homeworks/static/js/2.140f126c.chunk.js.LICENSE.txt",
+    "static/media/cat_standing_animated.7a5695a9.gif": "/simple-react-homeworks/static/media/cat_standing_animated.7a5695a9.gif",
+    "static/media/SuperCheckbox.module.css": "/simple-react-homeworks/static/media/smiley_PNG99.cdafdd84.png"
   },
   "entrypoints": [
-    "static/js/runtime-main.f59815ab.js",
-    "static/js/2.9b6351b6.chunk.js",
-    "static/css/main.ba874587.chunk.css",
-    "static/js/main.c7e0f3ec.chunk.js"
+    "static/js/runtime-main.996d5db5.js",
+    "static/js/2.140f126c.chunk.js",
+    "static/css/main.b92fa2d1.chunk.css",
+    "static/js/main.f241a968.chunk.js"
   ]
 }
