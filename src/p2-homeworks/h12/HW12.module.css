@@ -1,4 +1,4 @@
-.dark {
+.dark-back {
     background: dimgrey;
 }
 
@@ -6,7 +6,7 @@
     color: aliceblue;
 }
 
-.red {
+.red-back {
     background: lightcoral;
 }
 
@@ -14,7 +14,7 @@
     color: aqua;
 }
 
-.some {
+.some-back {
     background: lightgreen;
 }
 
